@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>YS</title>
+  <rect width="32" height="32" rx="7" fill="#101828"/>
+  <path fill="#fff" d="M2 7h4.5L10 14l3.5-7H18l-6 11v7H8v-7z"/>
+  <path fill="#5eead4" d="M29 7v4h-7a1.5 1.5 0 0 0 0 3h2.5a5.5 5.5 0 0 1 0 11H17v-4h7.5a1.5 1.5 0 0 0 0-3H22a5.5 5.5 0 0 1 0-11z"/>
+</svg>
